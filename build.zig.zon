@@ -1,0 +1,14 @@
+.{
+    .name = .zmatrix,
+    .version = "0.8.0",
+    .fingerprint = 0x9c85b0774457d5c0,
+    .minimum_zig_version = "0.14.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE.txt",
+        "README.md",
+    },
+}
